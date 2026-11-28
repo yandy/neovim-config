@@ -15,7 +15,7 @@ nvim
 # for markdown render
 ## make sure installed tar, curl, gcc, cargo
 cargo install tree-sitter-cli
-pnpm install -g @mermaid-js/mermaid-cli
+pnpm add -g @mermaid-js/mermaid-cli
 pnpx puppeteer browsers install chrome-headless-shell
 sudo pacman -S tectonic
 ```
