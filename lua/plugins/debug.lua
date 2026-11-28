@@ -31,7 +31,9 @@ vim.api.nvim_create_autocmd("FileType", {
 
         -- language configs
         -- python
-        require("dap-python").setup("debugpy-adapter")
+        -- 用 uv 启动 debugpy 适配器（uv run --with debugpy python -m debugpy.adapter），
+        -- 不依赖 mason 装 debugpy（mason 在 Windows 上创建 venv 可能因权限失败）
+        require("dap-python").setup("uv")
         table.insert(dap.configurations.python, {
             type = 'python',
             request = 'launch',

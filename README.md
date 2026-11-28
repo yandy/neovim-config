@@ -4,20 +4,19 @@
 
 ```sh
 # clone this config
-git clone https://github.com/yandy/neovim-config.git ~/.config/nvim
+git clone https://github.com/yandy/neovim-config.git $env:LOCALAPPDATA/nvim
 
 # install neccessary tools/packages
-sudo pacman -S neovim wl-clipboard luarocks lldb lazygit
+winget install -e --id=Neovim.Neovim
+winget install -e --id=JesseDuffield.lazygit
 
 # invoke nvim and wait for install completion
 nvim
 
 # for markdown render
 ## make sure installed tar, curl, gcc, cargo
-cargo install tree-sitter-cli
 pnpm add -g @mermaid-js/mermaid-cli
 pnpx puppeteer browsers install chrome-headless-shell
-sudo pacman -S tectonic
 ```
 
 ## usage
