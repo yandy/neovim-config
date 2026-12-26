@@ -7,7 +7,7 @@
 git clone https://github.com/yandy/neovim-config.git ~/.config/nvim
 
 # install neccessary tools/packages
-sudo pacman -S neovim wl-clipboard luarocks lldb lazygit
+sudo pacman -S neovim wl-clipboard luarocks lazygit
 
 # invoke nvim and wait for install completion
 nvim

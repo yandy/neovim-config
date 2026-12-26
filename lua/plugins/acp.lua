@@ -7,7 +7,7 @@ opts = {
     provider = "pi-acp",
     acp_providers = {
         ["pi-acp"] = {
-            command = "npx",
+            command = "pnpx",
             args = { "-y", "pi-acp" }
         }
     },

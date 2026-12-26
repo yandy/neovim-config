@@ -16,7 +16,7 @@ require('mason-auto-install').setup({
         "rust-analyzer",
         "bash-language-server",
         "lua-language-server",
-        "debugpy",
+        "codelldb",
         "js-debug-adapter"
     },
 })

@@ -31,7 +31,7 @@ vim.api.nvim_create_autocmd("FileType", {
 
         -- language configs
         -- python
-        require("dap-python").setup("debugpy-adapter")
+        require("dap-python").setup("uv")
         table.insert(dap.configurations.python, {
             type = 'python',
             request = 'launch',
@@ -46,15 +46,20 @@ vim.api.nvim_create_autocmd("FileType", {
         })
 
         -- cpp
-        dap.adapters.lldb = {
-            type = 'executable',
-            command = 'lldb-dap',
+        dap.adapters.codelldb = {
+            type = 'server',
+            host = '127.0.0.1',
+            port = '${port}',
+            executable = {
+                command = 'codelldb',
+                args = { '--port', '${port}' },
+            },
         }
 
         dap.configurations.cpp = {
             {
                 name = 'Launch',
-                type = 'lldb',
+                type = 'codelldb',
                 request = 'launch',
                 program = function()
                     return vim.fn.input('Path to executable: ', vim.fn.getcwd() .. '/', 'file')
