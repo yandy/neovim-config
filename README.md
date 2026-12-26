@@ -237,26 +237,6 @@ For each line in \[range\] replace a match of {pattern} with {string}.
 - `<leader>P` Paste image from system clipboard
 - *DRAG AND DROP* drag images from the web browser or file explorer into the terminal to automatically embed them, in `normal` mode.
 
-**agentic.nvim** [docs](https://github.com/carlos-algms/agentic.nvim)
-- `<c-.>` toggle agentic widget
-- `<localleader>r` rotate agentic chat layout
-- `q` close agentic widget
-- `<s-tab>` change mode (eg. plan, build)
-- `<localLeader>s` switch acp provider
-- `<localLeader>m` switch model
-- `<localLeader>t` switch think level
-- `<c-s>` submit prompt
-- `<c-'>` add file or selection to agentic context
-- `<c-/>` add all buffer diagnostics to agentic
-- `{Insert}<c-v>`/`<localLeader>p` paste image
-- `<esc><esc>` interrupt generation
-- `<localleader>n` new agentic session
-- `<localleader>l` list agentic session for restore
-- `<a-c-f>` scroll agentic page down
-- `<a-c-b>` scroll agentic page up
-- `]]` next heading
-- `[[` previous heading
-
 **debug** `:help dap.txt`, `:help dap-launch.json`
 Supported languages: Python, C/C++, JavaScript, TypeScript
 
