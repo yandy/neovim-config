@@ -215,8 +215,8 @@ For each line in \[range\] replace a match of {pattern} with {string}.
     - `P` toggle preview
 
 **snacks.terminal**
-- ```<c-`>``` open terminal
-- ```<c-s-`>``` new terminal
+- ```<c-.>``` open terminal
+- ```<c-s-.>``` new terminal
 
 **snacks.lazygit**
 - `<leader>G` open lazygit
