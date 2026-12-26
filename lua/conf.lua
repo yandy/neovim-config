@@ -78,9 +78,6 @@ vim.opt.scrolloff = 5
 -- Win
 vim.opt.winborder = 'single'
 
--- Required for agentic `opts.events.reload`
-vim.opt.autoread = true
-
 -- folding
 vim.opt.foldcolumn = '1' -- '0' is not bad
 vim.opt.foldlevel = 99

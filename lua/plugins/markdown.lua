@@ -12,7 +12,7 @@ require('nvim-treesitter').install({ 'css', 'scss', 'svelte', 'tsx', 'vue' })
 require('render-markdown').setup({
     preset = 'obsidian',
     anti_conceal = { enabled = false },
-    file_types = { "markdown", "md", "AgenticChat" },
+    file_types = { "markdown", "md" },
     completions = {
         blink = { enabled = true },
         lsp = { enabled = true }
