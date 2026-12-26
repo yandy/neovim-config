@@ -1,6 +1,7 @@
 vim.pack.add({
     { src = "https://github.com/catppuccin/nvim",            name = "catppuccin" },
     { src = "https://github.com/nvim-tree/nvim-web-devicons" },
+    { src = "https://github.com/sphamba/smear-cursor.nvim" },
 })
 
 require("catppuccin").setup({
@@ -10,5 +11,8 @@ require("catppuccin").setup({
         }
     }
 })
-
 vim.cmd.colorscheme "catppuccin-nvim"
+
+require('smear_cursor').setup({
+  -- Your options
+})
